@@ -28,7 +28,7 @@ namespace PCLTest02
             InitializeComponent();
 
             label1.Text = "초기상태";
-            label2.Text = "2601110299 장세은";
+            label2.Text = "장세은";
 
             // Timer 이벤트가 중복 연결되는 것을 방지
             timer1.Tick -= timer1_Tick;
