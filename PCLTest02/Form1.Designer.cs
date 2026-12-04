@@ -112,7 +112,7 @@
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(105, 12);
             this.label2.TabIndex = 6;
-            this.label2.Text = "2601110299 장세은";
+            this.label2.Text = "장세은";
             // 
             // chart1
             // 
